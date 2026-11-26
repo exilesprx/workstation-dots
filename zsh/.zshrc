@@ -29,6 +29,10 @@ if [ -d "$HOME/.cargo/bin" ]; then
     path=("$HOME/.cargo/bin" $path)
 fi
 
+if [ -d "$HOME/.local/bin" ]; then
+    path=("$HOME/.local/bin" $path)
+fi
+
 # mise
 if command -v mise &>/dev/null; then
     eval "$(mise activate zsh)"
@@ -76,10 +80,6 @@ fi
 # pnpm
 if [ -d "$HOME/.local/share/pnpm/bin" ]; then
     path=("$HOME/.local/share/pnpm/bin" $path)
-fi
-
-if [ -d "$HOME/.local/bin" ]; then
-    path=("$HOME/.local/bin" $path)
 fi
 
 # opencode
