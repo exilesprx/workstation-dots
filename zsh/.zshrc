@@ -29,11 +29,7 @@ if [ -d "$HOME/.cargo/bin" ]; then
     path=("$HOME/.cargo/bin" $path)
 fi
 
-if [ -d "$HOME/.local/bin" ]; then
-    path=("$HOME/.local/bin" $path)
-fi
-
-# mise
+# mise - .zprofile should export .local/bin for mise to be found
 if command -v mise &>/dev/null; then
     eval "$(mise activate zsh)"
 fi
@@ -85,6 +81,10 @@ fi
 # opencode
 if [ -d "$HOME/.opencode/bin" ]; then
     path=("$HOME/.opencode/bin" $path)
+fi
+
+if [ -d "$HOME/.local/bin" ]; then
+    path=("$HOME/.local/bin" $path)
 fi
 
 [ -f "$HOME/.zsh_functions" ] && source "$HOME/.zsh_functions"
