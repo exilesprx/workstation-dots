@@ -38,3 +38,10 @@ disable-via:
   rm /etc/udev/rules.d/99-via.rules
   udevadm control --reload-rules
   udevadm trigger
+
+setup-alacritty:
+  wget -O ./applications/alacritty.desktop https://raw.githubusercontent.com/alacritty/alacritty/refs/heads/master/extra/linux/Alacritty.desktop
+  wget -O /tmp/Alacritty.svg https://raw.githubusercontent.com/alacritty/alacritty/refs/heads/master/extra/logo/alacritty-term.svg
+  sudo mv /tmp/Alacritty.svg /usr/share/pixmaps/
+  just applications
+
