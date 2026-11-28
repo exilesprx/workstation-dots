@@ -22,7 +22,7 @@ unstow package:
   stow -v --delete --target={{target}} {{package}}
 
 applications:
-  stow -v --adopt --target={{applications}} applications
+  stow -v --adopt --target={{target}} applications
   sudo update-desktop-database {{applications}}
 
 # Via doesn't work with a symlink, so copy the file
@@ -38,10 +38,3 @@ disable-via:
   rm /etc/udev/rules.d/99-via.rules
   udevadm control --reload-rules
   udevadm trigger
-
-setup-alacritty:
-  wget -O ./applications/alacritty.desktop https://raw.githubusercontent.com/alacritty/alacritty/refs/heads/master/extra/linux/Alacritty.desktop
-  wget -O /tmp/Alacritty.svg https://raw.githubusercontent.com/alacritty/alacritty/refs/heads/master/extra/logo/alacritty-term.svg
-  sudo mv /tmp/Alacritty.svg /usr/share/pixmaps/
-  just applications
-
