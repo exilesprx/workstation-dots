@@ -3,7 +3,14 @@
 
 alias diff='diff -u --color'
 
-# Aliases
+if command -v lazygit &>/dev/null; then
+    alias lg='lazygit'
+fi
+
+if command -v opencode &>/dev/null; then
+    alias oc='opencode'
+fi
+
 if command -v eza &>/dev/null; then
     alias ls='eza --icons=always --color=always'
     alias ll='eza --icons=always --color=always -la'
