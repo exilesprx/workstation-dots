@@ -1,14 +1,16 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "model": "opencode/big-pickle",
-  "small_model": "opencode/deepseek-v4-flash-free",
   "default_agent": "plan",
-  "agent": {
-    "build": {
-      "model": "opencode/mimo-v2.5-free",
-      "color": "secondary",
+  "agents": {
+    "title": {
+      "model": "opencode/deepseek-v4.1-flash-free",
     },
-    "plan": { "model": "opencode/big-pickle", "color": "primary" },
+    "build": {
+      "model": "opencode/mimo-v2.6-flash-free",
+      "color": "#c6a0f6",
+    },
+    "plan": { "model": "opencode/big-pickle", "color": "#8aadf4" },
     "reviewer": {
       "description": "Read-only code reviewer and security auditor",
       "mode": "subagent",
@@ -19,7 +21,7 @@
     "q-a": {
       "description": "Codebase-wide comprehension and architectural Q&A",
       "mode": "subagent",
-      "model": "opencode/laguna-s-2.1-free",
+      "model": "opencode/big-pickle",
       "color": "#4ecdc4",
     },
   },
