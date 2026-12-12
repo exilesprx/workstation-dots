@@ -7,7 +7,7 @@
       "model": "opencode/deepseek-v4.1-flash-free",
     },
     "build": {
-      "model": "opencode/mimo-v2.6-flash-free",
+      "model": "opencode/deepseek-v4.1-flash-free",
       "color": "#c6a0f6",
     },
     "plan": { "model": "opencode/big-pickle", "color": "#8aadf4" },
