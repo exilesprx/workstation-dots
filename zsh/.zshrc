@@ -1,4 +1,5 @@
-#!/bin/zsh
+#!/usr/bin/env zsh
+
 typeset -U path
 
 # Keep 5000 lines of history within the shell and save it to ~/.zsh_history:
